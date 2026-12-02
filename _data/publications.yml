@@ -1,8 +1,9 @@
-# One entry per publication. Optional fields: image (e.g. /assets/journals/xyz.jpg), pdf, code, featured: true
+# One entry per publication. Optional fields: image (e.g. /assets/journals/xyz.jpg), logo_bg (colour; shows the whole image, for logos rather than covers), pdf, code, featured: true
 
 - title: "Network analysis"
   authors: "T. Grund"
   venue: "Elgar Encyclopedia of Economic Sociology"
+  image: /assets/journals/elgar-economic-sociology.jpg
   year: 2026
   type: book-chapter
   doi: ""
@@ -13,6 +14,8 @@
 - title: "Cross-national and historical variation in relative age effects in professional football"
   authors: "T. U. Grund"
   venue: "PLoS ONE"
+  image: /assets/journals/plos-one.png
+  logo_bg: "#fff"
   year: 2026
   type: article
   doi: "https://doi.org/10.1371/journal.pone.0354928"
@@ -23,6 +26,8 @@
 - title: "Negative emotions concentrate while positive emotions diffuse in football fan rivalries"
   authors: "T. U. Grund"
   venue: "PLoS ONE"
+  image: /assets/journals/plos-one.png
+  logo_bg: "#fff"
   year: 2026
   type: article
   doi: "https://doi.org/10.1371/journal.pone.0356757"
@@ -33,6 +38,8 @@
 - title: "Evolving homophily in higher education: how university settings transform international student relationships"
   authors: "T. Grund, A. Tiernan, B. A. Negrea"
   venue: "British Journal of Sociology of Education"
+  image: /assets/journals/bjse.jpg
+  logo_bg: "#fff"
   year: 2026
   type: article
   doi: "https://doi.org/10.1080/01425692.2026.2679479"
@@ -43,6 +50,7 @@
 - title: "nwergm: Exponential random graph models in Stata. Manual"
   authors: "T. U. Grund"
   venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
   year: 2026
   type: software
   doi: "https://doi.org/10.5281/zenodo.23661331"
@@ -53,6 +61,7 @@
 - title: "nwsaom: Stochastic actor-oriented models in Stata. Manual"
   authors: "T. U. Grund"
   venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
   year: 2026
   type: software
   doi: "https://doi.org/10.5281/zenodo.23623807"
@@ -63,6 +72,7 @@
 - title: "Simulation"
   authors: "T. U. Grund"
   venue: "Elgar Encyclopedia of Economic Sociology (A. Maurer, Ed.)"
+  image: /assets/journals/elgar-economic-sociology.jpg
   year: 2026
   type: book-chapter
   doi: ""
@@ -73,6 +83,7 @@
 - title: "Birds of a feather at first sight: Decomposing homophily into tie formation and persistence"
   authors: "T. U. Grund"
   venue: "Social Networks"
+  image: /assets/journals/social-networks.jpg
   year: 2026
   type: article
   doi: "https://doi.org/10.1016/j.socnet.2026.08.002"
@@ -83,6 +94,7 @@
 - title: "One body, many identities: a mathematical model of multidimensional segregation dynamics"
   authors: "T. U. Grund"
   venue: "Journal of Mathematical Sociology"
+  image: /assets/journals/mathematical-sociology.jpg
   year: 2026
   type: article
   doi: "https://doi.org/10.1080/0022250x.2026.2670311"
@@ -93,6 +105,7 @@
 - title: "Social media use and adolescent depressive symptoms: The moderating roles of gender and parental monitoring"
   authors: "T. U. Grund, H. Krüger, I. Pascu"
   venue: "International Journal of Mental Health and Addiction"
+  image: /assets/journals/ijmha.jpg
   year: 2025
   type: article
   doi: "https://doi.org/10.1007/s11469-025-01566-3"
@@ -103,6 +116,8 @@
 - title: "Harmony on the Plate: Peer Networks and the Evolution of Adolescent Vegetarian Identities"
   authors: "H. Krüger, R. Severijns, T. Grund, A. Tiernan, R. Hellpap"
   venue: "OSF preprint"
+  image: /assets/journals/osf.jpg
+  logo_bg: "#fff"
   year: 2025
   type: preprint
   doi: "https://doi.org/10.31234/osf.io/ndtrm_v2"
@@ -113,6 +128,7 @@
 - title: "Modellierung von Netzwerken in den Sozialwissenschaften"
   authors: "T. Grund"
   venue: "Handbuch Netzwerkforschung"
+  image: /assets/journals/handbuch-netzwerkforschung.jpg
   year: 2025
   type: book-chapter
   doi: ""
@@ -123,6 +139,8 @@
 - title: "Discrepancies in the perception of social support relationships (Stage 1 Registered Report)"
   authors: "H. Krüger, T. Grund, S. Letina, E. Long, J. Riddell, C. Zucca, M. McCann"
   venue: "OSF preprint"
+  image: /assets/journals/osf.jpg
+  logo_bg: "#fff"
   year: 2024
   type: preprint
   doi: ""
@@ -133,6 +151,7 @@
 - title: "Simulation und Netzwerke"
   authors: "T. Grund"
   venue: "Handbuch Netzwerkforschung"
+  image: /assets/journals/handbuch-netzwerkforschung.jpg
   year: 2024
   type: book-chapter
   doi: ""
@@ -173,6 +192,7 @@
 - title: "Accusation and confession discrepancies in bullying: Dual-perspective networks and individual-level attributes"
   authors: "T. G. Tatum, T. U. Grund"
   venue: "Social Networks"
+  image: /assets/journals/social-networks.jpg
   year: 2020
   type: article
   doi: ""

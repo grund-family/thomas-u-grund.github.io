@@ -1,5 +1,5 @@
 <article class="pub">
-<div class="cover" style="--h:{{ include.p.hue }}">{% if include.p.image %}<img src="{{ include.p.image | relative_url }}" alt="" loading="lazy">{% else %}<span>{{ include.p.venue }}</span>{% endif %}</div>
+<div class="cover{% if include.p.logo_bg %} logo{% endif %}" style="--h:{{ include.p.hue }}{% if include.p.logo_bg %};background:{{ include.p.logo_bg }}{% endif %}">{% if include.p.image %}<img src="{{ include.p.image | relative_url }}" alt="" loading="lazy">{% else %}<span>{{ include.p.venue }}</span>{% endif %}</div>
 <div class="meta">
 <h3>{% if include.p.doi != "" %}<a href="{{ include.p.doi }}">{{ include.p.title }}</a>{% else %}{{ include.p.title }}{% endif %}</h3>
 <p class="authors">{{ include.p.authors }}</p>
