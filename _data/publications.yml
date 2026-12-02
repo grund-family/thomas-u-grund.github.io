@@ -6,7 +6,7 @@
   image: /assets/journals/elgar-economic-sociology.jpg
   year: 2026
   type: book-chapter
-  doi: ""
+  doi: "https://doi.org/10.4337/9781035338337.00059"
   hue: 359
   abstract: ""
   featured: false
@@ -75,7 +75,7 @@
   image: /assets/journals/elgar-economic-sociology.jpg
   year: 2026
   type: book-chapter
-  doi: ""
+  doi: "https://doi.org/10.4337/9781035338337.00076"
   hue: 347
   abstract: ""
   featured: false
@@ -131,7 +131,7 @@
   image: /assets/journals/handbuch-netzwerkforschung.jpg
   year: 2025
   type: book-chapter
-  doi: ""
+  doi: "https://doi.org/10.1007/978-3-658-37503-4_42"
   hue: 12
   abstract: ""
   featured: false
@@ -143,7 +143,7 @@
   logo_bg: "#fff"
   year: 2024
   type: preprint
-  doi: ""
+  doi: "https://doi.org/10.31219/osf.io/uc2qy"
   hue: 183
   abstract: ""
   featured: false
@@ -154,7 +154,7 @@
   image: /assets/journals/handbuch-netzwerkforschung.jpg
   year: 2024
   type: book-chapter
-  doi: ""
+  doi: "https://doi.org/10.1007/978-3-658-37507-2_44-1"
   hue: 12
   abstract: ""
   featured: false
@@ -173,10 +173,10 @@
 
 - title: "Network stability issues in a co-offending population"
   authors: "C. Morselli, T. U. Grund, R. Boivin"
-  venue: "Crime and Networks (Lynne Rienner)"
+  venue: "Disrupting Criminal Networks (Lynne Rienner)"
   year: 2015
   type: book-chapter
-  doi: ""
+  doi: "https://doi.org/10.1515/9781626372573-005"
   hue: 66
   abstract: ""
   featured: false
@@ -199,7 +199,7 @@
   image: /assets/journals/social-networks.jpg
   year: 2020
   type: article
-  doi: ""
+  doi: "https://doi.org/10.1016/j.socnet.2019.09.001"
   hue: 29
   abstract: ""
   featured: false
@@ -209,7 +209,7 @@
   venue: "Springer"
   year: 2019
   type: book
-  doi: ""
+  doi: "https://doi.org/10.1007/978-3-030-30298-6"
   hue: 78
   abstract: ""
   featured: false
@@ -389,16 +389,6 @@
   abstract: ""
   featured: false
 
-- title: "Die Analytische Soziologie Peter Hedströms und die Tradition der rationalen Sozialtheorie"
-  authors: "T. Kron, T. Grund"
-  venue: "Die Analytische Soziologie in der Diskussion (VS Verlag)"
-  year: 2010
-  type: book-chapter
-  doi: ""
-  hue: 129
-  abstract: ""
-  featured: false
-
 - title: "Einführung in die Diskussion zur Analytischen Soziologie"
   authors: "T. Kron, T. Grund"
   venue: "Die Analytische Soziologie in der Diskussion (VS Verlag)"
@@ -424,7 +414,7 @@
   venue: "Cybernetics & Human Knowing"
   year: 2009
   type: article
-  doi: ""
+  doi: "https://www.ingentaconnect.com/content/imp/chk/2009/00000016/F0020001/art00005"
   hue: 330
   abstract: ""
   featured: false
