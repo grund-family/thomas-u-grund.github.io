@@ -162,6 +162,8 @@
 - title: "Modeling diffusion through statistical network analysis: A simulation study and empirical application to same-sex marriage"
   authors: "J. A. Elkink, T. U. Grund"
   venue: "International Studies Quarterly"
+  image: /assets/journals/international-studies-quarterly.jpg
+  logo_bg: "#4095bb"
   year: 2022
   type: article
   doi: "https://doi.org/10.1093/isq/sqab087"
@@ -182,6 +184,8 @@
 - title: "Role of Narrative and Social Networks in Thwarting Violence and Sexual Abuse in Young People’s Lives"
   authors: "M. Hydén, D. Gadd, T. U. Grund"
   venue: "British Journal of Social Work"
+  image: /assets/journals/british-journal-social-work.jpg
+  logo_bg: "#fff"
   year: 2020
   type: article
   doi: "https://doi.org/10.1093/bjsw/bcz114"
@@ -213,6 +217,7 @@
 - title: "Some friends matter more than others: BMI clustering among adolescents in four European countries"
   authors: "T. Grund, T. Tatum"
   venue: "Network Science"
+  image: /assets/journals/network-science.jpg
   year: 2019
   type: article
   doi: "https://doi.org/10.1017/nws.2018.20"
@@ -223,6 +228,8 @@
 - title: "Residential Segregation and ‘Ethnic Flight’ vs. ‘Ethnic Avoidance’ in Sweden"
   authors: "T. Müller, T. Grund, J. H. Koskinen"
   venue: "European Sociological Review"
+  image: /assets/journals/european-sociological-review.jpg
+  logo_bg: "#5191ce"
   year: 2018
   type: article
   doi: "https://doi.org/10.1093/esr/jcy010"
@@ -233,6 +240,8 @@
 - title: "The Relational Value of Network Experience in Teams: Evidence From the English Premier League"
   authors: "T. Grund"
   venue: "American Behavioral Scientist"
+  image: /assets/journals/american-behavioral-scientist.jpg
+  logo_bg: "#302a82"
   year: 2016
   type: article
   doi: "https://doi.org/10.1177/0002764216643133"
@@ -243,6 +252,7 @@
 - title: "Ethnic Homophily and Triad Closure: Mapping Internal Gang Structure Using Exponential Random Graph Models"
   authors: "T. Grund, J. A. Densley"
   venue: "Journal of Contemporary Criminal Justice"
+  image: /assets/journals/contemporary-criminal-justice.jpg
   year: 2014
   type: article
   doi: "https://doi.org/10.1177/1043986214553377"
@@ -253,6 +263,7 @@
 - title: "Multidimensional homophily in friendship networks"
   authors: "P. Block, T. Grund"
   venue: "Network Science"
+  image: /assets/journals/network-science.jpg
   year: 2014
   type: article
   doi: "https://doi.org/10.1017/nws.2014.17"
@@ -263,6 +274,8 @@
 - title: "Why Your Friends Are More Important and Special Than You Think"
   authors: "T. Grund"
   venue: "Sociological Science"
+  image: /assets/journals/sociological-science.jpg
+  logo_bg: "#fff"
   year: 2014
   type: article
   doi: "https://doi.org/10.15195/v1.a10"
@@ -270,9 +283,10 @@
   abstract: "Thomas U. Grund Sociological Science, April 14, 2014 DOI 10.15195/v1.a10 Abstract A large amount of research finds associations between individuals’ attributes and the position of individuals in network structures."
   featured: false
 
-- title: "Punishing the Foreigner: Implicit Discrimination in the Premier League Based on Oppositional Identity*"
+- title: "Punishing the Foreigner: Implicit Discrimination in the Premier League Based on Oppositional Identity"
   authors: "E. Gallo, T. Grund, J. J. Reade"
   venue: "Oxford Bulletin of Economics and Statistics"
+  image: /assets/journals/oxford-bulletin.jpg
   year: 2012
   type: article
   doi: "https://doi.org/10.1111/j.1468-0084.2012.00725.x"
@@ -283,6 +297,7 @@
 - title: "Ethnic heterogeneity in the activity and structure of a Black street gang"
   authors: "T. Grund, J. A. Densley"
   venue: "European Journal of Criminology"
+  image: /assets/journals/european-journal-criminology.jpg
   year: 2012
   type: article
   doi: "https://doi.org/10.1177/1477370812447738"
@@ -293,9 +308,123 @@
 - title: "Network Dynamics and Market Structure: The Case of Art Fairs"
   authors: "T. Yogev, T. Grund"
   venue: "Sociological Focus"
+  image: /assets/journals/sociological-focus.jpg
   year: 2012
   type: article
   doi: "https://doi.org/10.1080/00380237.2012.630846"
   hue: 117
   abstract: "Annual art fairs are a crucial element of the contemporary art market. Art galleries represent artists and exhibit their work at fairs all over the world. These fairs expose the gallery and its artists and create and maintain relationships with key actors in the global art market. Using data recording artists and galleries presenting at art fairs alongside qualitative interviews with different actors operating in the art market, we study the development of the art fair network over three years, 2005–2007. Our findings suggest significant network and homophily effects regarding the status and age of artists at fairs. However, the internationality of fairs and geographic distances between them do not seem to have any effect."
+  featured: false
+
+- title: "Book review: Agent-based computational sociology"
+  authors: "T. U. Grund"
+  venue: "Acta Sociologica"
+  image: /assets/journals/acta-sociologica.jpg
+  year: 2014
+  type: book-review
+  doi: "https://doi.org/10.1177/0001699314551684"
+  hue: 20
+  abstract: ""
+  featured: false
+
+- title: "Editorial: Agent-based modeling and techno-social systems"
+  authors: "D. Helbing, T. U. Grund"
+  venue: "Advances in Complex Systems"
+  year: 2013
+  type: editorial
+  doi: "https://doi.org/10.1142/s0219525913030021"
+  hue: 87
+  abstract: ""
+  featured: false
+
+- title: "How natural selection can create both self- and other-regarding preferences, and networked minds"
+  authors: "T. Grund, C. Waloszek, D. Helbing"
+  venue: "Scientific Reports"
+  year: 2013
+  type: article
+  doi: "https://doi.org/10.1038/srep01480"
+  hue: 154
+  abstract: "Biological competition is widely believed to result in the evolution of selfish preferences. The related concept of the 'homo economicus' is at the core of mainstream economics. However, there is also experimental and empirical evidence for other-regarding preferences. Here we present a theory that explains both, self-regarding and other-regarding preferences. Assuming conditions promoting non-cooperative behaviour, we demonstrate that intergenerational migration determines whether evolutionary competition results in a 'homo economicus' (showing self-regarding preferences) or a 'homo socialis' (having other-regarding preferences). Our model assumes spatially interacting agents playing prisoner's dilemmas, who inherit a trait determining 'friendliness', but mutations tend to undermine it. Reproduction is ruled by fitness-based selection without a cultural modification of reproduction rates. Our model calls for a complementary economic theory for 'networked minds' (the 'homo socialis') and lays the foundations for an evolutionarily grounded theory of other-regarding agents, explaining individually different utility functions as well as conditional cooperation."
+  featured: false
+
+- title: "Book review: Dynamical processes on complex networks"
+  authors: "T. U. Grund"
+  venue: "Journal of Mathematical Sociology"
+  image: /assets/journals/mathematical-sociology.jpg
+  year: 2013
+  type: book-review
+  doi: "https://doi.org/10.1080/0022250x.2012.728886"
+  hue: 221
+  abstract: ""
+  featured: false
+
+- title: "Network structure and team performance: The case of English Premier League soccer teams"
+  authors: "T. U. Grund"
+  venue: "Social Networks"
+  image: /assets/journals/social-networks.jpg
+  year: 2012
+  type: article
+  doi: "https://doi.org/10.1016/j.socnet.2012.08.004"
+  hue: 288
+  abstract: ""
+  featured: false
+
+- title: "Modeling the impact of supra-structural network nodes: The case of anonymous syringe sharing and HIV among people who inject drugs"
+  authors: "L. Richardson, T. Grund"
+  venue: "Social Science Research"
+  year: 2012
+  type: article
+  doi: "https://doi.org/10.1016/j.ssresearch.2011.12.004"
+  hue: 355
+  abstract: ""
+  featured: false
+
+- title: "Antecedents and consequences of social networks: macro-implications of micro-dynamics"
+  authors: "T. U. Grund"
+  venue: "DPhil thesis, University of Oxford"
+  year: 2011
+  type: thesis
+  doi: ""
+  hue: 62
+  abstract: ""
+  featured: false
+
+- title: "Die Analytische Soziologie Peter Hedströms und die Tradition der rationalen Sozialtheorie"
+  authors: "T. Kron, T. Grund"
+  venue: "Die Analytische Soziologie in der Diskussion (VS Verlag)"
+  year: 2010
+  type: book-chapter
+  doi: ""
+  hue: 129
+  abstract: ""
+  featured: false
+
+- title: "Einführung in die Diskussion zur Analytischen Soziologie"
+  authors: "T. Kron, T. Grund"
+  venue: "Die Analytische Soziologie in der Diskussion (VS Verlag)"
+  year: 2010
+  type: book-chapter
+  doi: "https://doi.org/10.1007/978-3-531-92510-3_1"
+  hue: 196
+  abstract: ""
+  featured: false
+
+- title: "Die Analytische Soziologie in der Diskussion"
+  authors: "T. Kron, T. Grund"
+  venue: "VS Verlag für Sozialwissenschaften"
+  year: 2010
+  type: book
+  doi: "https://doi.org/10.1007/978-3-531-92510-3"
+  hue: 263
+  abstract: ""
+  featured: false
+
+- title: "Society as a self-organized critical system"
+  authors: "T. Kron, T. Grund"
+  venue: "Cybernetics & Human Knowing"
+  year: 2009
+  type: article
+  doi: ""
+  hue: 330
+  abstract: ""
   featured: false
