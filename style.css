@@ -11,7 +11,6 @@ nav a{color:var(--fg);text-decoration:none;padding:.3rem 0;border-bottom:2px sol
 nav a:hover,nav a[aria-current]{border-bottom-color:var(--accent)}
 nav a.logo{display:flex;padding:0 0 2px}
 nav .logo img{display:block;height:24px;width:auto}
-@media(prefers-color-scheme:dark){nav .logo img[src*=nwcommands]{background:#fff;border-radius:4px;padding:0 4px}}
 .hero{background:#333 center/cover no-repeat;display:flex;align-items:center;color:#fff}
 .hero .in{width:100%;max-width:var(--max);margin:0 auto;padding:2rem 1.25rem}
 .hero h1{font-weight:700;letter-spacing:-.01em;font-size:clamp(2.2rem,7vw,4rem);margin:0;text-shadow:0 2px 12px rgba(0,0,0,.6)}
