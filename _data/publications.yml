@@ -14,6 +14,7 @@
 - title: "From Munich to the Rhineland: Exploring deterritorialised authenticity in transplanted festival culture"
   authors: "T. U. Grund"
   venue: "Leisure Studies"
+  image: /assets/journals/leisure-studies.jpg
   year: "Forthcoming"
   type: article
   doi: ""
@@ -35,6 +36,8 @@
 - title: "Perspectives: When execution becomes cheap – Generative AI and the new scarcity in science"
   authors: "T. U. Grund"
   venue: "Science and Public Policy"
+  image: /assets/journals/science-public-policy.jpg
+  logo_bg: "#fff"
   year: "Forthcoming"
   type: article
   doi: ""
@@ -273,6 +276,7 @@
 - title: "Social simulation for a digital society: applications and innovations in computational social science"
   authors: "D. Payne, J. A. Elkink, N. Friel, T. U. Grund, T. Hochstrasser, P. Lucas, A. Ottewill"
   venue: "Springer"
+  image: /assets/journals/social-simulation.jpg
   year: 2019
   type: book
   doi: "https://doi.org/10.1007/978-3-030-30298-6"
@@ -396,6 +400,7 @@
 - title: "Editorial: Agent-based modeling and techno-social systems"
   authors: "D. Helbing, T. U. Grund"
   venue: "Advances in Complex Systems"
+  image: /assets/journals/advances-complex-systems.jpg
   year: 2013
   type: editorial
   doi: "https://doi.org/10.1142/s0219525913030021"
@@ -406,6 +411,8 @@
 - title: "How natural selection can create both self- and other-regarding preferences, and networked minds"
   authors: "T. Grund, C. Waloszek, D. Helbing"
   venue: "Scientific Reports"
+  image: /assets/journals/scientific-reports.jpg
+  logo_bg: "#fff"
   year: 2013
   type: article
   doi: "https://doi.org/10.1038/srep01480"
@@ -448,6 +455,8 @@
 - title: "Antecedents and consequences of social networks: macro-implications of micro-dynamics"
   authors: "T. U. Grund"
   venue: "DPhil thesis, University of Oxford"
+  image: /assets/journals/oxford.jpg
+  logo_bg: "#012147"
   year: 2011
   type: thesis
   doi: ""
@@ -458,6 +467,7 @@
 - title: "Einführung in die Diskussion zur Analytischen Soziologie"
   authors: "T. Kron, T. Grund"
   venue: "Die Analytische Soziologie in der Diskussion (VS Verlag)"
+  image: /assets/journals/analytische-soziologie.jpg
   year: 2010
   type: book-chapter
   doi: "https://doi.org/10.1007/978-3-531-92510-3_1"
@@ -468,6 +478,7 @@
 - title: "Die Analytische Soziologie in der Diskussion"
   authors: "T. Kron, T. Grund"
   venue: "VS Verlag für Sozialwissenschaften"
+  image: /assets/journals/analytische-soziologie.jpg
   year: 2010
   type: book
   doi: "https://doi.org/10.1007/978-3-531-92510-3"
@@ -478,6 +489,7 @@
 - title: "Society as a self-organized critical system"
   authors: "T. Kron, T. Grund"
   venue: "Cybernetics & Human Knowing"
+  image: /assets/journals/cybernetics-human-knowing.jpg
   year: 2009
   type: article
   doi: "https://www.ingentaconnect.com/content/imp/chk/2009/00000016/F0020001/art00005"
