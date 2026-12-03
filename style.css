@@ -39,6 +39,7 @@ ul.plain{list-style:none;padding:0;margin:0}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
 .cover.logo{align-items:center}
 .cover.logo img{object-fit:contain}
+.cover.logo img[src*=beltz],.cover.logo img[src*=stata-press]{padding:0 8px}
 .cover span{font:700 .72rem/1.25 var(--sans);padding:.55rem;letter-spacing:.02em}
 .meta p{margin:.15rem 0}
 .authors{color:var(--muted);font-size:.95rem}

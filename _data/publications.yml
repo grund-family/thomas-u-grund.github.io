@@ -3,6 +3,7 @@
 - title: "Gendered defaults: The persistence of binary classification"
   authors: "T. U. Grund, A. Tiernan"
   venue: "Sociology"
+  image: /assets/journals/sociology.jpg
   year: "Forthcoming"
   type: article
   doi: ""
@@ -23,6 +24,7 @@
 - title: "Provided but not perceived? Dyadic discrepancies in emotional support perception and mental health in adolescent peer networks"
   authors: "H. Krüger, T. U. Grund, S. Letina, E. Long, J. Riddell, C. Zucca, M. McCann"
   venue: "Social Psychology Quarterly"
+  image: /assets/journals/social-psychology-quarterly.jpg
   year: "Forthcoming"
   type: article
   doi: ""
@@ -43,6 +45,8 @@
 - title: "Network Analysis with Stata: Concepts, Methods, and Applications"
   authors: "T. U. Grund"
   venue: "Stata Press"
+  image: /assets/journals/stata-press.png
+  logo_bg: "#1a476f"
   year: "Forthcoming"
   type: book
   doi: ""
@@ -53,6 +57,8 @@
 - title: "Grundlagen der empirischen Sozialforschung im digitalen Zeitalter"
   authors: "T. U. Grund"
   venue: "Beltz Juventa"
+  image: /assets/journals/beltz.svg
+  logo_bg: "#1f2a36"
   year: "Forthcoming"
   type: book
   doi: ""
