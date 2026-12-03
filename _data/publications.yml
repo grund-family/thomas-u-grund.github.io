@@ -1,5 +1,65 @@
 # One entry per publication. Optional fields: image (e.g. /assets/journals/xyz.jpg), logo_bg (colour; shows the whole image, for logos rather than covers), pdf, code, featured: true
 
+- title: "Gendered defaults: The persistence of binary classification"
+  authors: "T. U. Grund, A. Tiernan"
+  venue: "Sociology"
+  year: "Forthcoming"
+  type: article
+  doi: ""
+  hue: 200
+  abstract: ""
+  featured: false
+
+- title: "From Munich to the Rhineland: Exploring deterritorialised authenticity in transplanted festival culture"
+  authors: "T. U. Grund"
+  venue: "Leisure Studies"
+  year: "Forthcoming"
+  type: article
+  doi: ""
+  hue: 261
+  abstract: ""
+  featured: false
+
+- title: "Provided but not perceived? Dyadic discrepancies in emotional support perception and mental health in adolescent peer networks"
+  authors: "H. Krüger, T. U. Grund, S. Letina, E. Long, J. Riddell, C. Zucca, M. McCann"
+  venue: "Social Psychology Quarterly"
+  year: "Forthcoming"
+  type: article
+  doi: ""
+  hue: 322
+  abstract: ""
+  featured: false
+
+- title: "Perspectives: When execution becomes cheap – Generative AI and the new scarcity in science"
+  authors: "T. U. Grund"
+  venue: "Science and Public Policy"
+  year: "Forthcoming"
+  type: article
+  doi: ""
+  hue: 23
+  abstract: ""
+  featured: false
+
+- title: "Network Analysis with Stata: Concepts, Methods, and Applications"
+  authors: "T. U. Grund"
+  venue: "Stata Press"
+  year: "Forthcoming"
+  type: book
+  doi: ""
+  hue: 84
+  abstract: ""
+  featured: false
+
+- title: "Grundlagen der empirischen Sozialforschung (Lehrbuch)"
+  authors: "T. U. Grund"
+  venue: "Beltz Juventa"
+  year: "Forthcoming"
+  type: book
+  doi: ""
+  hue: 145
+  abstract: ""
+  featured: false
+
 - title: "Network analysis"
   authors: "T. Grund"
   venue: "Elgar Encyclopedia of Economic Sociology"
