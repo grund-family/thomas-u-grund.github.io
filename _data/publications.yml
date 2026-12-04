@@ -137,17 +137,6 @@
   abstract: "Homophily research traditionally examines which similarities predict tie formation. This study extends this perspective by investigating how the foundations of homophilous relationships evolve over time through sustained institutional interaction. Drawing on in-depth interviews with international students at a German university, we analyse how educational settings enable relationships—initially grounded in one similarity (e.g. nationality, language)—to develop additional bases (e.g. shared values, emotional bonds). We identify four mechanisms—shared vulnerability, language lock-in, ritual anchoring, and material frictions—through which strategic connections evolve into multidimensional relationships. Rather than a sign of integration failure, co-national ties often serve as staging grounds for broader network development. Our findings suggest that curricular design and institutional temporality, not merely contact opportunities, shape meaningful cross-group connections that enhance belonging and academic success."
   featured: true
 
-- title: "nwergm: Exponential random graph models in Stata. Manual"
-  authors: "T. U. Grund"
-  venue: "Software manual (Zenodo)"
-  image: /assets/journals/zenodo.jpg
-  year: 2026
-  type: software
-  doi: "https://doi.org/10.5281/zenodo.23661331"
-  hue: 128
-  abstract: ""
-  featured: false
-
 - title: "nwsaom: Stochastic actor-oriented models in Stata. Manual"
   authors: "T. U. Grund"
   venue: "Software manual (Zenodo)"
@@ -159,6 +148,67 @@
   abstract: "This is the manual for nwsaom, a Stata package that estimates stochastic actor-oriented models (SAOMs, also called Siena models) for panel network data. nwsaom follows the R package RSiena: it uses the same model, effects, method-of-moments algorithm, defaults and output, and it adds maximum-likelihood and Bayesian estimation following multiSiena. Everything runs inside Stata, with the simulations in a compiled, multithreaded plugin. The manual describes the syntax and every option, the effect library with its RSiena names (> 90% effects of RSiena's effects table that fall within what nwsaom covers), network-behavior co-evolution, undirected and two-mode networks, several networks and behaviors, rate effects, missing data and composition change, goodness of fit, score tests, tests for time heterogeneity, effect importance and meta-analysis of separate groups. It also documents the validation against RSiena, the behaviors of RSiena that nwsaom reproduces, the stored results, and worked examples with the Glasgow friendship data. nwsaom requires the nwcommands core package. It is meant for researchers who work in Stata or prefer it to R. It is not a replacement for RSiena, which remains the reference implementation and the more complete program, and it is not affiliated with or endorsed by the Siena project. The software is free software under the GNU General Public License, version 3. Please cite this manual and report the version printed by nwsaom version."
   featured: false
 
+- title: "nwergm: Exponential random graph models in Stata. Manual"
+  authors: "T. U. Grund"
+  venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
+  year: 2026
+  type: software
+  doi: "https://doi.org/10.5281/zenodo.23661331"
+  hue: 128
+  abstract: ""
+  featured: false
+
+- title: "nwalaam: Autologistic actor attribute models in Stata. Manual"
+  authors: "T. U. Grund"
+  venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
+  year: 2026
+  type: software
+  doi: "https://doi.org/10.5281/zenodo.24397901"
+  hue: 128
+  abstract: "This is the user manual and reference of nwalaam, a Stata package for autologistic actor attribute models (ALAAMs): models for a binary outcome on the actors of one fixed network (who smokes, who adopted a practice, who took a side), with effects such as contagion, activity, triangles, covariates, a setting network and a distance matrix. nwalaam builds on the nwcommands core package and follows ALAAMEE (Stivala, Wang and Lomi) in its effects, the definitions of their change statistics, its samplers (toggle, zero-or-one, snowball-conditional) and the equilibrium-expectation estimator, and MPNet in its default estimator, stochastic approximation. The manual describes the installation, the syntax and every option, the effects for undirected, directed and two-mode networks, the three estimators and their accuracy (including a comparison with the exact maximum likelihood estimate of the karate club), the special data features, exposure-threshold effects for complex contagion, goodness of fit (t-ratios and, as an extension, histograms of the simulated values), convergence diagnostics with trace plots and simulation from the model, the plot options (name, saving, export, graph options), worked examples (the karate club, smoking among Glasgow pupils, the Lazega law firm, the southern women), the validation against ALAAMEE and the exact distribution, and the limits of the package. nwalaam requires the nwcommands core package (version 3.29.0 or later) and Stata 17 or later and is meant for researchers who work in Stata. It is not a replacement for ALAAMEE or MPNet, which remain the reference implementations, and it is not affiliated with or endorsed by their authors. The software is free software under the GNU General Public License, version 3. The package and the manual were prepared with the help of an AI coding assistant working under the author's direction, as stated in the manual. Please cite this manual (all-versions DOI) and report the exact version printed by nwalaam version."
+  featured: false
+- title: "nwdynam: Dynamic network actor models in Stata. Manual"
+  authors: "T. U. Grund"
+  venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
+  year: 2026
+  type: software
+  doi: "https://doi.org/10.5281/zenodo.24398099"
+  hue: 128
+  abstract: "This is the manual for nwdynam, a Stata package that estimates dynamic network actor models (DyNAMs) for event data: the sender-based choice model, the rate model (with and without intercept) and the coordination model. nwdynam follows the R package goldfish: it uses the same models, effects, likelihoods, defaults and postestimation tools. Everything runs inside Stata, with the estimation in a compiled plugin. The manual describes the installation, the declaration of event data, the syntax and every option, the effect library with its goldfish names (inertia, reciprocity, degrees, closure, attribute effects, windows, effects through other networks, time-varying covariates, composition change, two-mode networks, opportunities), the postestimation commands (information criteria, log likelihood and probability of every event, outliers, change points) and two plots of the fit, estat choiceplot (the rank of the realised receiver among the risk set) and estat rateplot (observed and expected events per actor and per period), which are extensions of this package. The graph options of the postestimation plots (name(), saving(), export(), twoway options) are documented. The manual also covers the stored results, the limits, the numerical comparison with goldfish 1.6.12, run times, and worked examples with the emails of a manufacturing company. nwdynam requires the nwcommands core package (version 3.29.0 or later) and Stata 17 or later; it is tested on macOS with Stata 17 and on Linux and Windows with StataNow 19.5 MP. It is meant for researchers who work in Stata or prefer it to R. It is not a replacement for goldfish, which remains the reference implementation, and it is not affiliated with or endorsed by the goldfish project. The software is free software under the GNU General Public License, version 3. The package and the manual were prepared with the help of an AI coding assistant working under the author's direction, as stated in the manual. Please cite this manual and report the exact version printed by nwdynam version."
+  featured: false
+- title: "nwrem: Relational event models in Stata. Manual"
+  authors: "T. U. Grund"
+  venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
+  year: 2026
+  type: software
+  doi: "https://doi.org/10.5281/zenodo.24398012"
+  hue: 128
+  abstract: "This is the user manual and reference of nwrem, a Stata package for relational event models: models for a sequence of timed events between actors (who writes to whom, when), after Butts (2008). nwrem builds on the nwcommands core package and was written from the relational event framework of Butts and cross-checked against the R package relevent (version 1.2-1). The manual describes the installation, the model (the ordinal partial likelihood and the waiting-time likelihood, with maximum likelihood or the posterior mode), the syntax and every option, the effects (degree, inertia, recency, covariates of actors and pairs, triadic and shared-partner effects, fixed effects, participation shifts), risk sets with entry and exit, the stored results and model comparison, the diagnostics with graphs after the fit (estat rank, estat actors, estat time, extensions without a counterpart in relevent), worked examples with the e-mail log of a manufacturing company, the validation against relevent, the limits of the package and the technical background of the native plugin, with a timing comparison. nwrem requires Stata 17 or later and the nwcommands core package, version 3.29.0 or later. It is meant for researchers who work in Stata; it is not a replacement for relevent, which remains the reference implementation, and it is not affiliated with or endorsed by its author. The software is free software under the GNU General Public License, version 3. The package and the manual were prepared with the help of an AI coding assistant working under the author's direction, as stated in the manual. Please cite this manual and report the exact version printed by nwrem version."
+  featured: false
+- title: "nwlsm: Latent space models for networks in Stata. Manual"
+  authors: "T. U. Grund"
+  venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
+  year: 2026
+  type: software
+  doi: "https://doi.org/10.5281/zenodo.24398243"
+  hue: 128
+  abstract: "This is the user manual and reference of nwlsm, a Stata package for latent space models of networks: models in which every actor has a position in a latent space of one to ten dimensions and the probability of a tie depends on the distance between the positions (Euclidean model) or on their inner product (bilinear model). nwlsm builds on the nwcommands core package and follows the R package latentnet (Krivitsky and Handcock) in its model, priors, minimum Kullback-Leibler positions, latent clusters and BIC, and the latent space model of Hoff, Raftery and Handcock; it adds the latent space model for social influence of Sweet and Adhikari. The posterior is sampled by MCMC in a compiled plugin, with parallel chains. The manual describes the installation, the model and its priors, the data and the syntax, every option, worked examples (the karate club, Sampson's monks, the Lazega law firm, and simulated data for the influence model) for covariates, random sender, receiver and sociality effects, the bilinear term, latent clusters and the choice of their number by BIC, valued networks (Poisson, binomial, normal) and social influence, post-estimation, diagnostics and goodness of fit, the plot options (name, saving, export), the comparison of models, the validation against latentnet and by simulation, and the limits of the package. nwlsm requires the nwcommands core package (version 3.29.0 or later) and Stata 17 or later and is meant for researchers who work in Stata. It is not a replacement for latentnet, which remains the reference implementation, and it is not affiliated with or endorsed by its authors. The software is free software under the GNU General Public License, version 3. The package and the manual were prepared with the help of an AI coding assistant working under the author's direction, as stated in the manual. Please cite this manual (all-versions DOI) and report the exact version printed by nwlsm version."
+  featured: false
+- title: "nwsbm: Stochastic block models for networks in Stata. Manual"
+  authors: "T. U. Grund"
+  venue: "Software manual (Zenodo)"
+  image: /assets/journals/zenodo.jpg
+  year: 2026
+  type: software
+  doi: "https://doi.org/10.5281/zenodo.24398296"
+  hue: 128
+  abstract: "This is the user manual and reference of nwsbm, series 1.0 (examples produced with version 1.0.0 and the nwcommands core 3.29.0), a Stata package for stochastic block models of networks: the actors are sorted into blocks, the distribution of a tie depends only on the blocks of the two actors, and the number of blocks is chosen by the integrated classification likelihood (ICL). nwsbm builds on the nwcommands core package and follows the R packages blockmodels and sbm (variational EM, objective, ICL, model names) and greed (exact ICL, degree-corrected models, greedy search). It fits Bernoulli, Poisson and Gaussian models for undirected and directed one-mode networks with missing ties, the degree-corrected Poisson model, the latent block model for two-mode networks, and dyadic covariates with standard errors of the coefficients. The manual describes the installation, the models and the estimator, the syntax and every option, the selection of the number of blocks, the exact ICL and the greedy search, covariates, two-mode networks, the postestimation commands and stored results, the plots (blocked matrix, expected ties, memberships, block graph, ICL path), the comparison of models, the validation against sbm, blockmodels and greed as recorded in the test suite of the package, and the limits. Worked examples use the karate club, the law firm of Lazega and the Southern women of Davis, Gardner and Gardner. nwsbm requires the nwcommands core package (version 3.29.0 or later) and Stata 17 or later and is meant for researchers who work in Stata. It is not a replacement for the R packages, which remain the reference implementations, and it is not affiliated with or endorsed by their authors. The software is free software under the GNU General Public License, version 3. The package and the manual were prepared with the help of an AI coding assistant working under the author's direction, as stated in the manual. Please cite this manual (all-versions DOI) and report the exact version printed by nwsbm version."
+  featured: false
 - title: "Birds of a feather at first sight: Decomposing homophily into tie formation and persistence"
   authors: "T. U. Grund"
   venue: "Social Networks"
