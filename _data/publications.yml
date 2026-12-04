@@ -285,6 +285,16 @@
   abstract: ""
   featured: false
 
+- title: "Social simulation for a digital society: Introduction"
+  authors: "D. Payne, J. A. Elkink, T. U. Grund"
+  venue: "Social Simulation for a Digital Society (Springer)"
+  image: /assets/journals/social-simulation.jpg
+  year: 2019
+  type: book-chapter
+  doi: "https://doi.org/10.1007/978-3-030-30298-6_1"
+  hue: 78
+  abstract: ""
+  featured: false
 - title: "Some friends matter more than others: BMI clustering among adolescents in four European countries"
   authors: "T. Grund, T. Tatum"
   venue: "Network Science"
@@ -308,6 +318,16 @@
   abstract: "Residential segregation along ethnic categories has been associated with social disadvantages of minority group members. It is considered a driving factor in the reproduction of social inequalities and a pressing issue in many societies. While most research focuses on neighbourhood segregation in the United States, less is known about the origins of ethnic enclaves in European cities. We use complete data of residential moves within Stockholm municipality between 1990 and 2003 to test whether ‘ethnic flight’ or ‘ethnic avoidance’ drives segregation dynamics. On the macro level, we analyse the binary infrastructure of natives’ and immigrants’ movement flows between 128 neighbourhoods with exponential random graph models, which account for systemic dependencies in the structure of the housing market. On the micro level, we analyse individual-level panel data to account for differences between native and immigrant in- and out-movers. Our results show strong support for ‘ethnic avoidance’ on both levels—native Swedes avoid moving into neighbourhoods where ethnic minorities live. This is even more pronounced when controlling for socio-economic factors. At the same time, there is only little support for ‘ethnic flight’ on the micro level—native Swedes are only marginally more likely to move out of neighbourhoods where many immigrants live."
   featured: false
 
+- title: "Overlapping crime: Stability and specialization of co-offending relationships"
+  authors: "T. Grund, C. Morselli"
+  venue: "Social Networks"
+  image: /assets/journals/social-networks.jpg
+  year: 2017
+  type: article
+  doi: "https://doi.org/10.1016/j.socnet.2017.03.008"
+  hue: 29
+  abstract: ""
+  featured: false
 - title: "The Relational Value of Network Experience in Teams: Evidence From the English Premier League"
   authors: "T. Grund"
   venue: "American Behavioral Scientist"
@@ -496,5 +516,62 @@
   type: article
   doi: "https://www.ingentaconnect.com/content/imp/chk/2009/00000016/F0020001/art00005"
   hue: 330
+  abstract: ""
+  featured: false
+- title: 'Network size and network homophily: Same-sex friendships in 595 Scandinavian schools'
+  authors: "T. U. Grund"
+  venue: "Analytical Sociology: Actions and Networks (Wiley)"
+  image: /assets/journals/analytical-sociology-wiley.jpg
+  year: 2014
+  type: book-chapter
+  doi: "https://doi.org/10.1002/9781118762707.ch12"
+  hue: 210
+  abstract: ""
+  featured: false
+- title: 'Eine Mediensoziologie – aus der Sicht der Klassiker'
+  authors: "M. Jäckel, T. Grund"
+  venue: "Mediensoziologie: Grundfragen und Forschungsfelder (VS Verlag)"
+  image: /assets/journals/mediensoziologie.jpg
+  year: 2005
+  type: book-chapter
+  doi: "https://doi.org/10.1007/978-3-322-80675-8_3"
+  hue: 160
+  abstract: ""
+  featured: false
+- title: 'A dynamic discrete-choice model for movement flows'
+  authors: "J. Koskinen, T. Müller, T. Grund"
+  venue: "Studies in Theoretical and Applied Statistics (Springer)"
+  image: /assets/journals/theoretical-applied-statistics.jpg
+  year: 2018
+  type: conference-paper
+  doi: "https://doi.org/10.1007/978-3-319-73906-9_10"
+  hue: 40
+  abstract: ""
+  featured: false
+- title: 'Social network analysis using Stata'
+  authors: "T. Grund"
+  venue: "United Kingdom Stata Users’ Group Meetings"
+  year: 2015
+  type: conference-paper
+  doi: "https://ideas.repec.org/p/boc/usug15/21.html"
+  hue: 220
+  abstract: ""
+  featured: false
+- title: 'With a little help from my aunts? The role of extended family in intergenerational social mobility patterns'
+  authors: "T. S. Müller, T. U. Grund"
+  venue: "Annual Meeting of the Population Association of America, Boston"
+  year: 2014
+  type: conference-paper
+  doi: ""
+  hue: 280
+  abstract: ""
+  featured: false
+- title: 'Die Erhebung der „Ausgaben für den privaten Verbrauch“ in der Einkommens- und Verbrauchsstichprobe im Zeitvergleich von 1969 bis 2003'
+  authors: "T. Grund, M. Fleck"
+  venue: "ZUMA-Methodenbericht 2007/11"
+  year: 2007
+  type: report
+  doi: "https://www.ssoar.info/ssoar/handle/document/25097"
+  hue: 20
   abstract: ""
   featured: false

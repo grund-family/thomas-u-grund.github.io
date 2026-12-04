@@ -5,6 +5,10 @@ title: Publications
 <h1>Publications</h1>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&user=Sc05sIwAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar profile &rarr;</a></div>
 <p class="muted">Click “Abstract” to expand.</p>
+{% comment %}Order within a year: books, journal articles, book chapters, then everything else.{% endcomment %}
+{% assign top_types = "book,article,book-chapter" | split: "," %}
 {% assign years = site.data.publications | group_by: "year" | sort: "name" | reverse %}
 {% for y in years %}<section><h2>{{ y.name }}</h2>
-{% for p in y.items %}{% include pub.html p=p %}{% endfor %}</section>{% endfor %}
+
+{% for t in top_types %}{% for p in y.items %}{% if p.type == t %}{% include pub.html p=p %}{% endif %}{% endfor %}{% endfor %}
+{% for p in y.items %}{% unless top_types contains p.type %}{% include pub.html p=p %}{% endunless %}{% endfor %}</section>{% endfor %}
