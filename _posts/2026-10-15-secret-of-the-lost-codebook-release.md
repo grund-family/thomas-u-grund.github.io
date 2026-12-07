@@ -1,6 +1,9 @@
 ---
 title: "The Secret of the Lost Codebook: a research methods adventure"
 category: Software
+image: /assets/news/lost-codebook-trailer.jpg
+description: "A painted, fully voiced point-and-click adventure that teaches research methods, from the first question to the annual meeting. Free in any browser and free to use in teaching, with bonus points for courses."
+share: "The Secret of the Lost Codebook: a free point-and-click adventure that teaches research methods. Five acts, fully voiced, plays in any browser, and free to use in teaching. Trailer and game:"
 ---
 I have released [The Secret of the Lost Codebook](https://lostcodebook.org), a point-and-click adventure in the LucasArts tradition that teaches research methods. It is free to play in any browser, on a computer or a phone, and free to use in teaching.
 

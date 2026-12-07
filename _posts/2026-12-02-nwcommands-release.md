@@ -1,6 +1,8 @@
 ---
 title: "A major update to nwcommands: network analysis in Stata"
 category: Software
+description: "nwcommands now includes seven packages for statistical network modelling in Stata (ERGMs, SAOMs, relational event models, DyNAMs, ALAAMs, latent space and stochastic block models), with tutorials, manuals and teaching materials."
+share: "A major update to nwcommands, network analysis in Stata: now with ERGMs, SAOMs, relational event models, DyNAMs, ALAAMs, latent space and stochastic block models. Free and open source:"
 ---
 I have released a major update to [nwcommands](https://nwcommands.org), the collection of network analysis commands for Stata that I have been developing, on and off, for many years. Over the past year I have substantially revised and extended the software, including a new computational backend and a much broader range of methods.
 

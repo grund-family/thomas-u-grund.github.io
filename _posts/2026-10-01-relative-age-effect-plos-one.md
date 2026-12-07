@@ -1,6 +1,9 @@
 ---
 title: "Born early, picked first: relative age effects in professional football"
 category: Paper
+image: /assets/news/plos-relative-age.png
+description: "Across 47,723 professional footballers from 44 countries, 2.3 times as many were born in the first three months of the selection year as in the last three, and the gap has grown since the 1980s. New open-access article in PLOS ONE."
+share: "Born early, picked first – and it's getting worse. Across 47,723 pro footballers from 44 countries, 2.3× as many were born in the first 3 months of the selection year as in the last 3. New in @PLOSONE:"
 ---
 My article [Cross-national and historical variation in relative age effects in professional football](https://doi.org/10.1371/journal.pone.0354928) has been published in *PLOS ONE*. Across 47,723 professional footballers from 44 countries, born 1985–2009, 2.3 times as many were born in the first three months of the selection year as in the last three.
 

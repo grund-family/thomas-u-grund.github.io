@@ -1,7 +1,9 @@
 title: Thomas Grund
 description: Thomas Grund, Full Professor of Sociology, RWTH Aachen University.
-url: http://grund.co.uk
+url: https://grund.co.uk
 exclude: [README.md]
+x_handle: thomas_u_grund
+linkedin: https://www.linkedin.com/in/thomas-grund-710950248/
 excerpt_separator: "<!--more-->"
 defaults:
   - scope: {path: "", type: posts}
