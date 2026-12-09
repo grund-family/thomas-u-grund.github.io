@@ -49,11 +49,11 @@
   authors: "T. U. Grund, B. Anstötz"
   venue: "Poetics"
   image: /assets/journals/poetics.jpg
-  year: "Forthcoming"
+  year: 2027
   type: article
-  doi: ""
+  doi: "https://doi.org/10.1016/j.poetic.2026.102143"
   hue: 65
-  abstract: ""
+  abstract: "Research on gender in rap music has focused primarily on lyrical representation. Yet inequality in cultural fields is also reproduced through the relational infrastructures that shape collaboration and visibility. This study examines gender dynamics in feature collaborations in German rap from 2005 to 2025, using data on 684 solo artists and 11,418 dated collaboration events, analysed with negative binomial regression and Dynamic Network Actor Models. We distinguish two levels at which gender inequality can arise, participation and partner choice. Female artists realise roughly 72% fewer outgoing collaborations than equally popular male artists, while male artists show a strong same-gender partner-selection tendency with no statistically detectable equivalent among female artists. We find no support for three compensating mechanisms (status distance tolerance, geographic co-location and label co-membership)."
   featured: false
 - title: "Network Analysis with Stata: Concepts, Methods, and Applications"
   authors: "T. U. Grund"

@@ -9,6 +9,8 @@ Together with Ben Anstötz, I have published [Two levels of gendered exclusion: 
 
 This paper began as a student project in our Master's programme in Sociology at RWTH Aachen University. Ben started it in a course, and it grew into a full study that went through peer review and is now a journal article. Seeing a course project turn into a publication is one of the best things that can happen in teaching.
 
+<a href="https://doi.org/10.1016/j.poetic.2026.102143"><img class="fig" style="max-width:640px;border:1px solid var(--line);border-radius:8px" src="{{ '/assets/news/poetics-article-first-page.png' | relative_url }}" alt="First page of the article in Poetics: Two levels of gendered exclusion: participation and partner choice in German rap collaboration networks, by Thomas U. Grund and Ben Anstötz" loading="lazy"></a>
+
 <!--more-->
 
 Research on gender in rap has mostly looked at lyrics. We look instead at the relational side: who collaborates with whom. We use data on 684 solo artists (621 men, 63 women) and 11,418 dated feature collaborations between 2005 and 2025, and analyse them with negative binomial regression and Dynamic Network Actor Models.

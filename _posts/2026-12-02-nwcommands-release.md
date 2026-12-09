@@ -6,6 +6,8 @@ share: "A major update to nwcommands, network analysis in Stata: now with ERGMs,
 ---
 I have released a major update to [nwcommands](https://nwcommands.org), the collection of network analysis commands for Stata that I have been developing, on and off, for many years. Over the past year I have substantially revised and extended the software, including a new computational backend and a much broader range of methods.
 
+<a href="https://nwcommands.org"><img class="fig" style="max-width:420px" src="{{ '/assets/news/nwcommands-logo.png' | relative_url }}" alt="nwcommands logo" width="900" height="199" loading="lazy"></a>
+
 <!--more-->
 
 ## Statistical network models
