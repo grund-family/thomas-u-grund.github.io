@@ -21,3 +21,5 @@ We distinguish two levels at which inequality can arise:
 We also tested three mechanisms that might compensate for this, namely status distance, geographic co-location and label co-membership. We find no difference between male and female receivers, so no support for them.
 
 The article is open access: [read it in Poetics](https://doi.org/10.1016/j.poetic.2026.102143).
+
+DOI: [10.1016/j.poetic.2026.102143](https://doi.org/10.1016/j.poetic.2026.102143)
