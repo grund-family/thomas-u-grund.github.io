@@ -19,7 +19,7 @@ The article is an exploratory case study based on participant observation during
 
 - **Embodied credentialing**, observed as costume normativity: a learnable bodily practice becomes a marker of belonging.
 - **Ratification of effort**, observed as productive ritual failure: collective engagement with the failures of newcomers to perform a ritual correctly helps confirm the effort.
-- **Institutional scaffolding**, observed as strategic commercial programming: commercial programming sustains participation.
+- **Institutional scaffolding**, observed as strategic commercial programming: the festival's programme and sponsors sustain participation.
 
 The analysis suggests that authenticity in transplanted festivals may come less from geographic origin or cultural inheritance than from collective performance, shared learning and institutional support. The article offers this as a preliminary framework and points to directions for future empirical research.
 
