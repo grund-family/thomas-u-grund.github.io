@@ -1,6 +1,7 @@
 ---
 title: "Hate focuses, love spreads: emotions in football fan rivalries"
 category: Paper
+doi: https://doi.org/10.1371/journal.pone.0356757
 image: /assets/news/plos-fan-rivalries.png
 description: "Using reports from 36,223 German football fans, this open-access PLOS ONE article shows that fan communities concentrate their hate on fewer clubs than their love, both in how they allocate their feelings and in how feelings toward a club are focused."
 share: "Hate focuses, love spreads. Among 36,223 German football fans, hate is concentrated on a few rivals, while love is spread across many clubs. New in @PLOSONE:"

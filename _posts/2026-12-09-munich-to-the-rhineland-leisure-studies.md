@@ -1,6 +1,7 @@
 ---
 title: "From Munich to the Rhineland: authenticity at Aachen's Oktoberfest"
 category: Paper
+doi: https://doi.org/10.1080/02614367.2026.2775306
 image: /assets/news/leisure-oecher-wiesn.jpg
 description: "Can a festival transplanted from Bavaria to Aachen still feel authentic? Participant observation at the Öcher Wiesn suggests authenticity comes from collective performance, shared learning and institutional support rather than origin. New open-access article in Leisure Studies."
 share: "Can an Oktoberfest transplanted to Aachen feel authentic? Participant observation at the Öcher Wiesn suggests authenticity comes from collective effort and shared learning, not geographic origin. New open access in Leisure Studies:"

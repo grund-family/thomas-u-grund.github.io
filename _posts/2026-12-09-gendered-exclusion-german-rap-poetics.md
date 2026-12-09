@@ -1,6 +1,7 @@
 ---
 title: "Two levels of gendered exclusion in German rap collaborations"
 category: Paper
+doi: https://doi.org/10.1016/j.poetic.2026.102143
 image: /assets/news/poetics-rap-gender-paper.png
 description: "Across 11,418 feature collaborations among 684 German rap artists (2005–2025), women realise about 72% fewer outgoing collaborations than equally popular men, and male artists favour male partners. New open-access article in Poetics."
 share: "Gender inequality in German rap collaborations works on two levels: women realise ~72% fewer outgoing features than equally popular men, and male artists favour male partners. 11,418 collaborations, 2005–2025. New in Poetics, with Ben Anstötz:"
