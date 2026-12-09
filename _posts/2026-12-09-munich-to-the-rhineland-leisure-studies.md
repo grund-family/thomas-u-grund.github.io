@@ -24,6 +24,8 @@ The article is an exploratory case study based on participant observation during
 
 The analysis suggests that authenticity in transplanted festivals may come less from geographic origin or cultural inheritance than from collective performance, shared learning and institutional support. The article offers this as a preliminary framework and points to directions for future empirical research.
 
+It was really fun for me to engage with something completely different and to use a research method that is very different from what I usually do. I think it is important to keep an open mind.
+
 The article is open access: [read it in Leisure Studies](https://doi.org/10.1080/02614367.2026.2775306).
 
 DOI: [10.1080/02614367.2026.2775306](https://doi.org/10.1080/02614367.2026.2775306)
