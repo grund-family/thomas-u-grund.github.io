@@ -69,3 +69,8 @@ footer .social a:hover{color:var(--accent)}
 footer .social svg{width:20px;height:20px;fill:currentColor}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem}
 @media(max-width:560px){.pub{grid-template-columns:72px 1fr}.cover{width:72px}.news-item{grid-template-columns:minmax(0,1fr);gap:.1rem}}
+
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.sw article{background:var(--card);border-radius:10px;box-shadow:0 1px 2px rgba(0,0,0,.06);padding:1.1rem 1.2rem;display:flex;flex-direction:column}
+.sw article>p>a>img,.sw article>p>a>picture>img{display:block;height:56px;width:auto;max-width:100%}
+.sw h3{margin:.4rem 0 0}.sw .links{margin-top:auto}
