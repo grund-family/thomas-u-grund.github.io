@@ -74,3 +74,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem}
 .sw article{background:var(--card);border-radius:10px;box-shadow:0 1px 2px rgba(0,0,0,.06);padding:1.1rem 1.2rem;display:flex;flex-direction:column}
 .sw article>p>a>img,.sw article>p>a>picture>img{display:block;height:56px;width:auto;max-width:100%}
 .sw h3{margin:.4rem 0 0}.sw .links{margin-top:auto}
+.icons{display:flex;gap:1.3rem;margin:0;padding-top:1.5rem}
+.icons a{color:var(--muted)}
+.icons a:hover{color:var(--accent)}
+.icons svg{width:1.6rem;height:1.6rem;fill:currentColor;display:block}
+.icons+section{padding-top:1.2rem}
