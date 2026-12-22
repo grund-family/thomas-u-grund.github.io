@@ -4,11 +4,11 @@
   authors: "T. U. Grund, A. Tiernan"
   venue: "Sociology"
   image: /assets/journals/sociology.jpg
-  year: "Forthcoming"
+  year: 2026
   type: article
-  doi: ""
+  doi: "https://doi.org/10.1177/00380385261497650"
   hue: 200
-  abstract: ""
+  abstract: "Despite increasing recognition of gender diversity, binary gender fields remain embedded in forms, databases and bureaucratic systems. This article develops the concept of layered persistence to explain how these outdated categories endure through the interaction of infrastructural lock-in, embodied routine and discursive invisibility. Drawing on comparative evidence from administrative reforms in Germany, the United Kingdom, Canada, Australia and the United States, we analyse the friction between policy change and institutional obduracy. The article shows how technical systems, normative assumptions and symbolic power combine to reproduce binary classification even where gender diversity is formally recognised, generating ongoing classificatory strain for those who do not fit. Rather than treating persistence as inertia, the article reframes it as an active social process requiring structural, cultural and political interventions. We contribute to the sociology of classification by explaining how outdated categories endure and what this reveals about the institutional reproduction of social order."
   featured: false
 
 - title: "From Munich to the Rhineland: Exploring deterritorialised authenticity in transplanted festival culture"
@@ -38,11 +38,11 @@
   venue: "Science and Public Policy"
   image: /assets/journals/science-public-policy.jpg
   logo_bg: "#fff"
-  year: "Forthcoming"
+  year: 2026
   type: article
-  doi: ""
+  doi: "https://doi.org/10.1093/scipol/scag099"
   hue: 23
-  abstract: ""
+  abstract: "Generative and agentic AI have sharply reduced the cost of routine research execution: coding, drafting, literature search, and first-pass analysis. This Perspective argues that AI does not simply automate scientific work; it relocates its scarcity. As execution becomes cheap, the binding constraint shifts first to researcher judgement and then to the journals, funders, reviewers, and editors that select and certify claims. Rising output creates a quantity shock, while cheaper polish weakens familiar signals of competence and creates a signal shock. Early responses, such as caps on grant applications, ration volume without restoring evaluators’ ability to discriminate. Science policy should instead treat evaluative capacity as infrastructure, develop process and provenance signals, use partial randomisation where signals no longer discriminate, and govern AI use inside evaluation itself. When plausible-looking claims become cheap to produce, deciding which deserve belief and attention becomes the scarce resource."
   featured: false
 
 - title: "Two Levels of Gendered Exclusion: Participation and Partner Choice in German Rap Collaboration Networks"
