@@ -1,18 +1,20 @@
 ---
-title: "When execution becomes cheap: generative AI and the new scarcity in science"
+title: "When execution becomes cheap, judgement becomes scarce"
 category: Paper
 doi: https://doi.org/10.1093/scipol/scag099
-description: "Generative AI does not simply automate scientific work, it relocates its scarcity: from execution to judgement and to the institutions that select and certify claims. New Perspective in Science and Public Policy."
-share: "When plausible-looking claims become cheap to produce, deciding which deserve belief becomes the scarce resource. New Perspective in Science and Public Policy:"
+description: "AI is making routine research work cheap. What gets scarce instead is judgement, and the institutions that decide which claims deserve belief. New Perspective in Science and Public Policy."
+share: "AI makes routine research work cheap. What becomes scarce is judgement: deciding which claims deserve belief and attention. New Perspective in Science and Public Policy:"
 ---
-I have published [Perspectives: When execution becomes cheap – Generative AI and the new scarcity in science](https://doi.org/10.1093/scipol/scag099) in *Science and Public Policy*.
+Coding, drafting, searching the literature, running a first analysis: AI has made much of the routine work of research cheap. So what is left that is hard?
 
 <!--more-->
 
-Generative and agentic AI have sharply reduced the cost of routine research execution: coding, drafting, literature search and first-pass analysis. The Perspective argues that AI does not simply automate scientific work; it relocates its scarcity. As execution becomes cheap, the binding constraint shifts first to researcher judgement and then to the journals, funders, reviewers and editors that select and certify claims.
+In a new Perspective in *Science and Public Policy*, [When execution becomes cheap](https://doi.org/10.1093/scipol/scag099), I argue that AI does not simply automate science. It moves the scarcity. First to researchers' judgement: which questions are worth asking, and which results can be trusted. Then to the journals, funders, reviewers and editors who select and certify claims.
 
-Rising output creates a **quantity shock**, while cheaper polish weakens familiar signals of competence and creates a **signal shock**. Early responses, such as caps on grant applications, ration volume without restoring evaluators' ability to discriminate. Science policy should instead treat evaluative capacity as infrastructure, develop process and provenance signals, use partial randomisation where signals no longer discriminate, and govern AI use inside evaluation itself.
+Two things happen at once. There is simply more of everything, a quantity shock. And polish becomes cheap, so the familiar signs of competence tell us less, a signal shock. Capping the number of grant applications rations volume, but it does not help evaluators tell good from bad.
 
-When plausible-looking claims become cheap to produce, deciding which deserve belief and attention becomes the scarce resource.
+What might help instead: treat evaluative capacity as infrastructure, build signals of process and provenance, use partial randomisation where signals no longer discriminate, and think carefully about how AI is used inside evaluation itself.
+
+When plausible-looking claims are cheap to produce, deciding which ones deserve belief and attention becomes the scarce resource.
 
 DOI: [10.1093/scipol/scag099](https://doi.org/10.1093/scipol/scag099)
