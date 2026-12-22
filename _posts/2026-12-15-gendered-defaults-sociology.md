@@ -1,18 +1,26 @@
 ---
-title: "Gendered defaults: why binary gender fields persist"
+title: "Gendered defaults: The persistence of binary classification"
 category: Paper
 doi: https://doi.org/10.1177/00380385261497650
-description: "Why do binary gender fields survive in forms, databases and bureaucratic systems even where gender diversity is formally recognised? New open-access article in Sociology, with Aisling Tiernan."
-share: "Why do binary gender fields persist in forms and databases, even where gender diversity is formally recognised? New in Sociology, with Aisling Tiernan:"
+description: "Why does the binary gender field survive in forms and databases even when the policy changes? New paper in Sociology with Aisling Tiernan, on layered persistence."
+share: "Institutions increasingly recognise gender diversity, yet many forms and databases still offer just two options. Why does that default survive even when the policy changes? New in Sociology, with Aisling Tiernan:"
 ---
-Together with Aisling Tiernan, I have published [Gendered defaults: The persistence of binary classification](https://doi.org/10.1177/00380385261497650) in *Sociology*. The article is open access.
+We live in a fast-changing world. But some things don't change. I've always been fascinated by this selectivity.
+
+Why do we still shake hands when we meet? Why do some British sinks still have separate hot and cold taps? How has the fax machine survived in some public offices?
 
 <!--more-->
 
-Despite increasing recognition of gender diversity, binary gender fields remain embedded in forms, databases and bureaucratic systems. We develop the concept of **layered persistence** to explain how these outdated categories endure through the interaction of infrastructural lock-in, embodied routine and discursive invisibility.
+I've been thinking about what a more general sociology of persistence might look like. In a new paper with Aisling Tiernan, published in *Sociology*, we explore one example: [Gendered defaults: The persistence of binary classification](https://doi.org/10.1177/00380385261497650).
 
-Drawing on comparative evidence from administrative reforms in Germany, the United Kingdom, Canada, Australia and the United States, we analyse the friction between policy change and institutional obduracy. Technical systems, normative assumptions and symbolic power combine to reproduce binary classification even where gender diversity is formally recognised, and this generates ongoing classificatory strain for those who do not fit.
+Institutions increasingly recognise gender diversity, yet many of their forms and databases still offer just two options. Why does that default survive even when the policy changes?
 
-We reframe persistence not as inertia but as an active social process that requires structural, cultural and political interventions. In this way, the article contributes to the sociology of classification.
+We argue that this is a case of **layered persistence**. Databases are built around two categories, everyday routines assume them, and the question on the form is so familiar that many people barely notice it. These layers reinforce one another. A policy can change while the person filling in the form still faces the same two boxes.
+
+Sometimes change needs a push on several fronts at once. In this case, that can mean revising the policy, updating the database and rethinking when staff need to ask about gender in the first place.
+
+I'd love to hear what other examples come to mind. What's something you're surprised we still do?
+
+The article is open access: [read it in Sociology](https://doi.org/10.1177/00380385261497650).
 
 DOI: [10.1177/00380385261497650](https://doi.org/10.1177/00380385261497650)
