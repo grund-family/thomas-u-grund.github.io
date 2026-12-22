@@ -1,11 +1,16 @@
 ---
 title: "When execution becomes cheap, judgement becomes scarce"
 category: Paper
+image: /assets/news/execution-cheap.jpg
 doi: https://doi.org/10.1093/scipol/scag099
 description: "AI is making routine research work cheap. What gets scarce instead is judgement, and the institutions that decide which claims deserve belief. New Perspective in Science and Public Policy."
 share: "AI makes routine research work cheap. What becomes scarce is judgement: deciding which claims deserve belief and attention. New Perspective in Science and Public Policy:"
 ---
 Coding, drafting, searching the literature, running a first analysis: AI has made much of the routine work of research cheap. So what is left that is hard?
+
+<a href="https://doi.org/10.1093/scipol/scag099"><img class="fig" style="max-width:640px;border-radius:8px" src="{{ '/assets/news/execution-cheap.jpg' | relative_url }}" alt="A tall stack of papers, and a hand holding a magnifying glass over the one sheet at the bottom"></a>
+
+*Image generated with AI.*
 
 <!--more-->
 
