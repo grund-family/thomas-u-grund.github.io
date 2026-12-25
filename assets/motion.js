@@ -12,7 +12,7 @@
   var hero=document.querySelector('.hero[data-motion]'); if(!hero) return;
   var net=hero.hasAttribute('data-net'), cv=document.createElement('canvas'); cv.setAttribute('aria-hidden','true'); if(net) hero.prepend(cv);
   var c=cv.getContext('2d'), text=hero.querySelector('.in'), W, H, mx=0, my=0, sx=0, sy=0, seen=true;
-  var nodes=[], colors=['#fff','#fff','#a45cff','#2fc4c2','#ffb33b'];
+  var nodes=[], colors=['#fff','#fff','#d0d0d0','#aaa','#888'];
   function rnd(a,b){return a+Math.random()*(b-a)}
   // kept to the left and lower part of the photo, away from the face
   for(var i=0;net&&i<60;i++){var low=i%3==0;
