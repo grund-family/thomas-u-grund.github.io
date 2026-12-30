@@ -15,7 +15,7 @@ It reads from 39 sources through their public interfaces, among them Bluesky, Ma
 
 ## Install
 
-You need R 4.1 or later. On Windows and Mac it comes ready-built for the current R version and the one before, so you need no compiler; [the website says more](https://thomas-u-grund.github.io/gleanly/?lang=r).
+On Windows and Mac you need R 4.5 or later, and it comes ready-built, so you need no compiler; [the website says more](https://thomas-u-grund.github.io/gleanly/?lang=r).
 
 ```
 install.packages("gleanly", repos = c("https://thomas-u-grund.r-universe.dev",
