@@ -4,7 +4,7 @@ title: News
 hero_image: /assets/bg-news.jpg
 hero_gradient: rgba(0,0,0,.45),rgba(0,0,0,.45)
 ---
-<p class="muted">Talks, papers, software releases and other announcements.</p>
+<p class="muted">Talks, papers, software releases and other announcements. <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>
 <section style="border:0">
 {% for n in site.posts %}{% include news_item.html n=n %}{% else %}<p>Nothing yet.</p>{% endfor %}
 </section>

@@ -1,0 +1,32 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>{{ site.title | xml_escape }} – News</title>
+  <link>{{ '/news.html' | absolute_url }}</link>
+  <description>Talks, papers, software releases and other announcements.</description>
+  <language>en</language>
+  <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml"/>
+  {%- if site.posts.first %}
+  <lastBuildDate>{{ site.posts.first.date | date_to_rfc822 }}</lastBuildDate>
+  {%- endif %}
+  {%- assign abs_src = 'src="' | append: site.url | append: '/' %}
+  {%- assign abs_href = 'href="' | append: site.url | append: '/' %}
+  {%- for post in site.posts limit:20 %}
+  {%- assign summary = post.description | default: post.excerpt %}
+  <item>
+    <title>{{ post.title | xml_escape }}</title>
+    <link>{{ post.url | absolute_url }}</link>
+    <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
+    <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+    {%- if post.category %}
+    <category>{{ post.category | xml_escape }}</category>
+    {%- endif %}
+    <description>{{ summary | strip_html | normalize_whitespace | strip | xml_escape }}</description>
+    <content:encoded>{{ post.content | replace: 'src="/', abs_src | replace: 'href="/', abs_href | xml_escape }}</content:encoded>
+  </item>
+  {%- endfor %}
+</channel>
+</rss>
