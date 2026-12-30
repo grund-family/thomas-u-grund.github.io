@@ -4,7 +4,7 @@ title: News
 hero_image: /assets/bg-news.jpg
 hero_gradient: rgba(0,0,0,.45),rgba(0,0,0,.45)
 ---
-<p class="muted">Talks, papers, software releases and other announcements. <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>
+<p class="muted">Talks, papers, software releases and other announcements. <a class="rss" href="{{ '/feed.xml' | relative_url }}" aria-label="RSS feed" title="RSS feed"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="3.5" cy="20.5" r="3.5"/><path d="M0 8.5v4.6c6 0 10.9 4.9 10.9 10.9h4.6C15.5 15.4 8.6 8.5 0 8.5ZM0 0v4.6C10.7 4.6 19.4 13.3 19.4 24H24C24 10.7 13.3 0 0 0Z"/></svg></a></p>
 <section style="border:0">
 {% for n in site.posts %}{% include news_item.html n=n %}{% else %}<p>Nothing yet.</p>{% endfor %}
 </section>
