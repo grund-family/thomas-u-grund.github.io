@@ -15,11 +15,11 @@ It reads from 39 sources through their public interfaces, among them Bluesky, Ma
 
 ## Install
 
-You need R 4.1 or later. The package is built from source, so on some computers you first need a compiler; [the website says how](https://thomas-u-grund.github.io/gleanly/?lang=r).
+You need R 4.1 or later. On Windows and Mac it comes ready-built for the current R version and the one before, so you need no compiler; [the website says more](https://thomas-u-grund.github.io/gleanly/?lang=r).
 
 ```
-install.packages("remotes")
-remotes::install_github("thomas-u-grund/gleanly", subdir = "r")
+install.packages("gleanly", repos = c("https://thomas-u-grund.r-universe.dev",
+                                     "https://cloud.r-project.org"))
 library(gleanly)
 ```
 
